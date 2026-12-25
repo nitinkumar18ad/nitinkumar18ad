@@ -121,7 +121,7 @@ me.say_hi()
 
 <div align="center">
 
-| 🏥 [AI-HealthCare](https://github.com/nitinkumar18ad/AI-HealthCare) | 🔬 [AI-Skin-Disease-Detector](https://github.com/nitinkumar18ad/AI-Skin-Disease-Detector) | 🔐 [Password-Manager](https://github.com/nitinkumar18ad/Password-Manager) |
+| 🏥 [MediGuide](https://github.com/nitinkumar18ad/MediGuide) | 🔬 [AI-Skin-Disease-Detector](https://github.com/nitinkumar18ad/AI-Skin-Disease-Detector) | 🔐 [Password-Manager](https://github.com/nitinkumar18ad/Password-Manager) |
 |:---:|:---:|:---:|
 | AI-powered healthcare assistant using FastAPI & LLMs | Computer vision model to detect skin diseases from images | Secure encrypted password storage & retrieval |
 | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![CV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
